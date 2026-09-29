@@ -1,3 +1,5 @@
+> **Retired 2026-09-29.** The desktop app is no longer developed. OpenMNK runs in the browser at https://openmnk.com; the agent loop is [Emericen/agent](https://github.com/Emericen/agent).
+
 # OpenMNK
 
 ![OpenMNK Banner](assets/banner.png)
