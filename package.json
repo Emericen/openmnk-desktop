@@ -59,7 +59,7 @@
     "@types/ws": "^8.18.1",
     "@vitejs/plugin-react": "^4.3.4",
     "electron": "^35.1.5",
-    "electron-builder": "^26.8.1",
+    "electron-builder": "^26.15.3",
     "electron-notarize": "^1.2.2",
     "electron-rebuild": "^3.2.9",
     "electron-vite": "^3.1.0",
